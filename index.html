@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M5-ABP4_Asincronía</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div id="divDatos">
+            <h5>Ingrese los siguientes datos:</h5>
+            <form id="formDatos">
+                <div class="inputs my-3">
+
+                    <label for="inputNombre">Nombre:</label>
+                    <input type="text" id="inputNombre" name="nombre"></input>
+
+                    <label for="inputCorreo">Correo:</label>
+                    <input type="text" id="inputCorreo" name="correo"></input>
+
+                    <label for="inputCiudad">Ciudad:</label>
+                    <input type="text" id="inputCiudad" name="ciudad"></input>
+                </div>
+                <div class="buttons">
+                <button id="btnCallback" class="btn btn-primary m-2" type="button">Callback</button>
+                <button id="btnPromise" class="btn btn-primary m-2" type="button">Promise</button>
+                <button id="btnAsyncAwait" class="btn btn-primary m-2" type="button">Async/Await</button>
+                </div>
+            </form>
+            <p id="mensajeDatos" class="mt-3"></p>
+
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
